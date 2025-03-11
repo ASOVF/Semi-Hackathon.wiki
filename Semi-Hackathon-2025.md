@@ -1,7 +1,7 @@
 Du mardi 25 mars 2025 14h au mercredi 26 mars 2025 17h
 
 ## Le programme
-Mardi 25 mars matin, Le Semi Hackathon est précédé par la dernière partie des journées annuelles OV France 
+A noter: Mardi 25 mars matin, Le Semi Hackathon est précédé par la dernière partie des journées annuelles OV France 
 ### Mardi 25 mars
 
 14:00 Introduction
