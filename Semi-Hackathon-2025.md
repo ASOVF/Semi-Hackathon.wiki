@@ -9,6 +9,7 @@ Du mardi 25 mars 2025 14h au mercredi 26 mars 2025 17h
 14:15 Séminaire
 
 15:30 Pause café
+
 17:00 Fin de la journée
 
 
