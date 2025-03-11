@@ -16,7 +16,8 @@ Laura Debisschop et Baptiste Cecconi
 16:00 librairie pyVAMDC (https://github.com/VAMDC/pyVAMDC), principales fonctionnalités
 Carlo Maria Zwölf et Nicolas Moreau
 
-16:30 à venir
+16:30 Présentation/démo  de l'utilisation du CROCC pour les services de l'OVGSO
+Jean-Michel Glorian et Mickaël Boiziot
 
 17:00 Fin de la journée
 
