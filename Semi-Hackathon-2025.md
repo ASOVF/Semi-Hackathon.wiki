@@ -25,6 +25,18 @@ poursuite ailleurs pour celles et ceux qui le souhaitent
 ## Mercredi 26 mars
 9:00 Introduction de la journée
 
-15:30 Pause café
+10:15 Pause café
+
+12:15 Pause repas
+
+14:00
+
+14:30
+
+15:00 Pause café
+
+15:30
 
 16:30 Conclusion de l'édition 2025
+
+Bon retour à toutes et à tous
