@@ -16,7 +16,7 @@ Laura Debisschop et Baptiste Cecconi
 16:00 librairie pyVAMDC (https://github.com/VAMDC/pyVAMDC), principales fonctionnalités
 Carlo Maria Zwölf et Nicolas Moreau
 
-16:30
+16:30 à venir
 
 17:00 Fin de la journée
 
