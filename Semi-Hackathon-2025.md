@@ -11,13 +11,16 @@ A noter: Mardi 25 mars matin, Le Semi Hackathon est précédé par la dernière 
 15:00 Présentation / démo de l'outil Data Stewardship Wizard, un outil de gestion de PGD (plan de gestion de données). 
 Laura Debisschop et Baptiste Cecconi 
 
-
-
 15:30 Pause café
+
+16:00 librairie pyVAMDC (https://github.com/VAMDC/pyVAMDC), principales fonctionnalités
+Carlo Maria Zwölf et Nicolas Moreau
+
+16:30
 
 17:00 Fin de la journée
 
-
+poursuite ailleurs pour celles et ceux qui le souhaitent
 
 ## Mercredi 26 mars
 9:00 Introduction de la journée
