@@ -45,13 +45,13 @@ Pierre-Yves Martin
 
 12:15 Pause repas
 
-14:00
+14:00 à venir
 
-14:30
+14:30 à venir
 
 15:00 Pause café
 
-15:30
+15:30 à venir
 
 16:30 Conclusion de l'édition 2025
 
