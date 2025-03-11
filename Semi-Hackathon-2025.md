@@ -17,7 +17,7 @@ Laura Debisschop et Baptiste Cecconi
 Carlo Maria Zwölf et Nicolas Moreau
 
 16:30 Présentation/démo  de l'utilisation du CROCC pour les services de l'OVGSO
-Jean-Michel Glorian et Mickaël Boiziot
+Jean-Michel Glorian, Mickaël Boiziot et Loïc Bertin
 
 17:00 Fin de la journée
 
