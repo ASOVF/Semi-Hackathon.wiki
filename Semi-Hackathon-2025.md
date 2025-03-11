@@ -41,7 +41,7 @@ Pierre Le Sidaner
 11:15 Simbad et Registry.
 Anaïs Oberto
 
-11:45 Présentation/démo des outils construit autour d'exoplanet.eu 
+11:45 Présentation/démo des outils construits autour d'exoplanet.eu 
 Pierre-Yves Martin
 
 12:15 Pause repas
