@@ -6,7 +6,12 @@ Du mardi 25 mars 2025 14h au mercredi 26 mars 2025 17h
 
 14:00 Introduction
 
-14:15 Séminaire
+14:15 Séminaire (autour de l'IA) ?
+
+15:00 Présentation / démo de l'outil Data Stewardship Wizard, un outil de gestion de PGD (plan de gestion de données). 
+Laura Debisschop et Baptiste Cecconi 
+
+
 
 15:30 Pause café
 
