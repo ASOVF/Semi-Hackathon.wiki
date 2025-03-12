@@ -4,7 +4,7 @@ Du mardi 25 mars 2025 14h au mercredi 26 mars 2025 17h
 A noter: Mardi 25 mars matin, Le Semi Hackathon est précédé par la dernière partie des journées annuelles OV France 
 ### Mardi 25 mars
 
-14:00 Introduction du Semi Hackhathon. Nouvelles et programme. 
+14:00 Introduction du Semi Hackhathon. Nouvelles (MaDICS, AstroInfo 2025) et programme. 
 Les membres du comité
 
 14:15 Séminaire ou présentation autour de l'IA + discussion si présentation
