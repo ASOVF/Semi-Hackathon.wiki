@@ -49,7 +49,8 @@ Pierre-Yves Martin
 14:00 Évolutions des techniques de développement de VOLLT.
 Grégory Mantelet
 
-14:30 à venir
+14:30 extraction et exploitation de metadata DataOrigin dans VOTable.
+Gilles Landais
 
 15:00 Pause café
 
