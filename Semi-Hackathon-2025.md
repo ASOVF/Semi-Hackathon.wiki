@@ -46,7 +46,8 @@ Pierre-Yves Martin
 
 12:15 Pause repas
 
-14:00 à venir
+14:00 Évolutions des techniques de développement de VOLLT.
+Grégory Mantelet
 
 14:30 à venir
 
