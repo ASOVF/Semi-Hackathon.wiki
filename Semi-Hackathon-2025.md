@@ -54,7 +54,8 @@ Gilles Landais
 
 15:00 Pause café
 
-15:30 à venir
+15:30 Discussion autour d'EOSC
+animé par Pierre Le Sidaner
 
 16:30 Conclusion de l'édition 2025.
 Le comité
