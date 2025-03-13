@@ -44,6 +44,9 @@ Anaïs Oberto
 11:30 Présentation/démo des outils construits autour d'exoplanet.eu 
 Pierre-Yves Martin
 
+12:00 a venir
+Nathan Barloy
+
 12:30 Pause repas
 
 14:00 Évolutions des techniques de développement de VOLLT.
@@ -54,7 +57,7 @@ Gilles Landais
 
 15:00 Pause café
 
-15:30 Discussion autour d'EOSC
+15:30 Discussion autour d'EOSC.
 animé par Pierre Le Sidaner
 
 16:30 Conclusion de l'édition 2025.
