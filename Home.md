@@ -32,3 +32,8 @@ Les réunions précédentes :
 [Réunion 2018](http://www.france-vo.org/twiki/bin/view/JOURNEESSpecifiques/Semi-Hack-a-Thon4.html)
 
 [Réunion 2017](http://www.france-vo.org/twiki/bin/view/JOURNEESSpecifiques/Semi-Hack-a-Thon3.html)
+
+[Réunion 2016](http://www.france-vo.org/twiki/bin/view/JOURNEESSpecifiques/Semi-Hack-a-Thon2.html)
+
+[Réunion 2015](http://www.france-vo.org/twiki/bin/view/JOURNEESSpecifiques/Semi-Hack-a-Thon1.html)
+
