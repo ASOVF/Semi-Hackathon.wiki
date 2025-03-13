@@ -4,7 +4,7 @@ Du mardi 25 mars 2025 14h au mercredi 26 mars 2025 17h
 A noter: Mardi 25 mars matin, Le Semi Hackathon est précédé par la dernière partie des journées annuelles OV France 
 ### Mardi 25 mars
 
-14:00 Introduction du Semi Hackhathon. Nouvelles (MaDICS, AstroInfo 2025) et programme. 
+14:00 Introduction du Semi Hackhathon. Nouvelles (MaDICS, AstroInfo 2025) et programme du semi. 
 Les membres du comité
 
 14:10 IA et astronomie, présentation et discussion
@@ -44,7 +44,7 @@ Anaïs Oberto
 11:30 Présentation/démo des outils construits autour d'exoplanet.eu 
 Pierre-Yves Martin
 
-12:00 a venir
+12:00 Présentation d'un outils de génération de table obscore.
 Nathan Barloy
 
 12:30 Pause repas
