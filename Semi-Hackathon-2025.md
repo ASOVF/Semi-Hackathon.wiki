@@ -33,7 +33,7 @@ Laurent Bourgès et Guillaume Mella
 9:35 Portail Web pour l'accès aux données hautes énergies Cherenkov.
 Mathieu servillat
 
-10:00 Pause café
+10:05 Pause café
 
 10:30 Evolution au sein de l'IVOA (OpenAPI - utilisation du format parquet)
 Pierre Le Sidaner
