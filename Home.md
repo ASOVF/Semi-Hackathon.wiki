@@ -1,3 +1,4 @@
+
 ### Espace d'information et de travail pour les réunions annuelles du Semi Hackathon de l'Action Spécifique Observatoires Virtuels France 
 
 Les réunions annuelles sont semi-structurées et proposent des présentations, démos, tutoriels, discussions, etc.
@@ -23,5 +24,8 @@ Les réunions précédentes :
 
 [Réunion 2021](http://www.france-vo.org/twiki/bin/view/JOURNEESSpecifiques/SemiHackAThon7.html)
 
-[Réunion 2020](http://www.france-vo.org/twiki/bin/view/JOURNEESSpecifiques/SemiHackAThon6.html)
+[Réunion 2020](http://www.france-vo.org/twiki/bin/view/JOURNEESSpecifiques/SemiHackAThon5.html)
 
+[Réunion 2019](http://www.france-vo.org/twiki/bin/view/JOURNEESSpecifiques/SemiHackAThon4.html)
+[Réunion 2018](http://www.france-vo.org/twiki/bin/view/JOURNEESSpecifiques/SemiHackAThon3.html)
+[Réunion 2017](http://www.france-vo.org/twiki/bin/view/JOURNEESSpecifiques/SemiHackAThon2.html)
