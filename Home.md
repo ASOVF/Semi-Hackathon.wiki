@@ -30,4 +30,5 @@ Les réunions précédentes :
 
 
 [Réunion 2018](http://www.france-vo.org/twiki/bin/view/JOURNEESSpecifiques/SemiHackAThon3.html)
+
 [Réunion 2017](http://www.france-vo.org/twiki/bin/view/JOURNEESSpecifiques/SemiHackAThon2.html)
