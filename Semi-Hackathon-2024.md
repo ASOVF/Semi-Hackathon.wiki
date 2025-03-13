@@ -1,11 +1,16 @@
 Mardi 19 mars 2024
 
 12:00 Déjeuner libre
+
 14:00 introduction du 10ème Semi-Hackathon, le Comité
+
 14:05 Quelques nouvelles: Symposium MaDICS 2024, AstroInfo 2025, etc. André Schaaff
+
 14:15 Session HiPS, Thomas Boch, Pierre Fernique
 lien vers le tutoriel: https://aladin.cds.unistra.fr/tutorials/OV-France-2024/
+
 15:15 Pause café
+
 15:45 Portail Planétologie avec localisation et le portail de découverte Elasticsearch, Pierre Le Sidaner
 16:15 RDF et sémantique, Baptiste Cecconi
 16:40 JSON-LD, Gilles Landais
@@ -27,7 +32,9 @@ Mercredi 20 mars 2024
 A noter pour l'après-midi: une partie principale aura lieu en salle de réunion de la Coupole avec possibilité de réunion dans une seconde salle (de cours) en parallèle, pause café commune à 15:00
 14:00 Les standards VO dans le "SKA regional center network", François Bonnarel
 14:30 Focus sur un sujet d'actualité, l'IA: partage d'expérience(s) et discussion, toutes/tous
+
 15:00 Pause café
+
 15:30 intervention de dernière minute ou discussion sur un sujet particulier (langages, librairies, etc.)
 16:15 Discussion générale puis conclusion, toutes/tous
 16:30 Fin du Semi-Hackathon, en route pour le 11ème
