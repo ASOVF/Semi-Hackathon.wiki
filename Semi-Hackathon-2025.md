@@ -27,24 +27,24 @@ poursuite ailleurs pour celles et ceux qui le souhaitent
 ## Mercredi 26 mars
 9:00 Introduction de la journée
 
-9:10 JMMC Data Science (TAP).
+9:O5 JMMC Data Science (TAP).
 Laurent Bourgès et Guillaume Mella
 
-9:40 Portail Web pour l'accès aux données hautes énergies Cherenkov.
+9:35 Portail Web pour l'accès aux données hautes énergies Cherenkov.
 Mathieu servillat
 
-10:15 Pause café
+10:00 Pause café
 
-10:45 Evolution au sein de l'IVOA (OpenAPI - utilisation du format parquet)
+10:30 Evolution au sein de l'IVOA (OpenAPI - utilisation du format parquet)
 Pierre Le Sidaner
 
-11:15 Simbad et Registry.
+11:00 Simbad et Registry.
 Anaïs Oberto
 
-11:45 Présentation/démo des outils construits autour d'exoplanet.eu 
+11:30 Présentation/démo des outils construits autour d'exoplanet.eu 
 Pierre-Yves Martin
 
-12:15 Pause repas
+12:30 Pause repas
 
 14:00 Évolutions des techniques de développement de VOLLT.
 Grégory Mantelet
