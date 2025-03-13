@@ -7,7 +7,7 @@ A noter: Mardi 25 mars matin, Le Semi Hackathon est précédé par la dernière 
 14:00 Introduction du Semi Hackhathon. Nouvelles (MaDICS, AstroInfo 2025) et programme. 
 Les membres du comité
 
-14:15 Séminaire ou présentation autour de l'IA + discussion si présentation
+14:10 IA et astronomie, présentation et discussion
 
 15:00 Présentation / démo de l'outil Data Stewardship Wizard, un outil de gestion de PGD (plan de gestion de données). 
 Laura Debisschop et Baptiste Cecconi 
