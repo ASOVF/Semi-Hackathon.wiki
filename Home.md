@@ -7,3 +7,8 @@ Les réunions annuelles sont semi-structurées et proposent des présentations, 
 Le programme est disponible ici:
 
 [Réunion 2025](https://github.com/ASOVF/Semi-Hackathon/wiki/Semi-Hackathon-2025)
+
+
+
+
+Les réunions précédentes :
