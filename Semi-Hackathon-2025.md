@@ -48,7 +48,7 @@ Anaïs Oberto
 11:30 Présentation/démo des outils construits autour d'exoplanet.eu 
 Pierre-Yves Martin
 
-12:00 Présentation d'un outils de génération de table obscore.
+12:00 Présentation d'un outil de génération de table obscore.
 Nathan Barloy
 
 12:30 Pause repas
