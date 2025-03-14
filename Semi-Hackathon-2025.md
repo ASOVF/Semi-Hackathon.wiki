@@ -10,8 +10,8 @@ Les membres du comité
 14:10 Détection d'émissions radio en provenance de Jupiter dans les données du réseau décamétrique
 Stéphane Aicardi
 
-14:30 Discussion IA et Astronomie
-Toutes et tous
+14:30 Discussion IA et Astronomie.
+animé par André Schaaff
 
 15:00 Présentation / démo de l'outil Data Stewardship Wizard, un outil de gestion de PGD (plan de gestion de données). 
 Laura Debisschop et Baptiste Cecconi 
