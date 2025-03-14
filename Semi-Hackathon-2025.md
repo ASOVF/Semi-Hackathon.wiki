@@ -4,7 +4,7 @@ Du mardi 25 mars 2025 14h au mercredi 26 mars 2025 17h
 A noter: Mardi 25 mars matin, Le Semi Hackathon est précédé par la dernière partie des journées annuelles OV France 
 ### Mardi 25 mars
 
-14:00 Introduction du Semi Hackhathon. Nouvelles (MaDICS, AstroInfo 2025) et programme du semi. 
+14:00 Introduction du Semi Hackhathon. Nouvelles (MaDICS, AstroInfo 2025, etc.) et programme du semi. 
 Les membres du comité
 
 14:10 Détection d'émissions radio en provenance de Jupiter dans les données du réseau décamétrique
