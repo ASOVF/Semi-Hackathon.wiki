@@ -65,6 +65,7 @@ Gilles Landais
 animé par Pierre Le Sidaner
 
 16:30 Présentation de dernière minute, discussion, puis  conclusion
+
 17:00 Clôture  de l'édition 2025. Le comité
 
 Bon retour à toutes et à tous
