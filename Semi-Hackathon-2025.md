@@ -1,6 +1,6 @@
  **2015...2025 Le Semi Hackathon OV France a 10 ans** !
 
-Du mardi 25 mars 2025 14h au mercredi 26 mars 2025 17h à l'Observatoire de Paris
+Du mardi 25 mars 2025 14h au mercredi 26 mars 2025 17h à l'Observatoire de Paris (Salle du Conseil)
 
 ## Le programme
 A noter: Mardi 25 mars matin, Le Semi Hackathon est précédé par la dernière partie des journées annuelles OV France 
