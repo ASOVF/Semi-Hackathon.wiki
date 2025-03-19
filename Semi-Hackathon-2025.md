@@ -11,11 +11,11 @@ A noter: Mardi 25 mars matin, Le Semi Hackathon est précédé par la dernière 
 14:00 Introduction du Semi Hackhathon. Nouvelles (MaDICS, AstroInfo 2025, etc.) et programme du semi. 
 Les membres du comité
 
-14:10 Détection d'émissions radio en provenance de Jupiter dans les données du réseau décamétrique
+14:10 Détection d'émissions radio en provenance de Jupiter dans les données du réseau décamétrique.
 Stéphane Aicardi
 
 14:30 Discussion IA et Astronomie.
-animé par André Schaaff
+animée par André Schaaff
 
 15:00 Présentation / démo de l'outil Data Stewardship Wizard, un outil de gestion de PGD (plan de gestion de données). 
 Laura Debisschop et Baptiste Cecconi 
@@ -30,7 +30,7 @@ Jean-Michel Glorian, Mickaël Boiziot et Loïc Bertin
 
 17:00 Fin de la journée
 
-poursuite ailleurs pour celles et ceux qui le souhaitent
+poursuite ailleurs pour celles et ceux qui le souhaitent !
 
 ## Mercredi 26 mars
 9:00 Introduction de la journée
@@ -66,7 +66,7 @@ Gilles Landais
 15:00 Pause café
 
 15:30 Discussion autour d'EOSC.
-animé par Pierre Le Sidaner
+animée par Pierre Le Sidaner
 
 16:30 Présentation de dernière minute, discussion, puis  conclusion
 
