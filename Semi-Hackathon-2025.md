@@ -5,7 +5,7 @@ Du mardi 25 mars 2025 14h au mercredi 26 mars 2025 17h à l'Observatoire de Pari
 Pour la prise de notes collectives : https://pad.unistra.fr/p/SEMIHACKATHON2025
 
 ## Le programme
-A noter: Mardi 25 mars matin, Le Semi Hackathon est précédé par la dernière partie des journées annuelles OV France 
+A noter: Mardi 25 mars matin, Le Semi Hackathon est précédé par la dernière partie des journées annuelles OV France dont le programme est ici : https://asov.obspm.fr/journees-asov/
 ### Mardi 25 mars
 
 14:00 Introduction du Semi Hackhathon. Nouvelles (MaDICS, AstroInfo 2025, etc.) et programme du semi. 
