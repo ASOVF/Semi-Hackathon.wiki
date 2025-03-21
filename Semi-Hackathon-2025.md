@@ -39,7 +39,7 @@ poursuite ailleurs pour celles et ceux qui le souhaitent !
 Laurent Bourgès et Guillaume Mella
 
 9:35 Portail Web pour l'accès aux données hautes énergies Cherenkov.
-Mathieu servillat
+Mathieu servillat et Onur Ates
 
 10:05 Pause café
 
