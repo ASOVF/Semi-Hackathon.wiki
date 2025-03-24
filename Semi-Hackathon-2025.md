@@ -1,6 +1,7 @@
  **2015...2025 Le Semi Hackathon OV France a 10 ans** !
 
 Du mardi 25 mars 2025 14h au mercredi 26 mars 2025 17h à l'Observatoire de Paris (Salle du Conseil)
+
 Les supports seront disponibles ici https://github.com/ASOVF/Semi-Hackathon/tree/supports-2025
 
 
