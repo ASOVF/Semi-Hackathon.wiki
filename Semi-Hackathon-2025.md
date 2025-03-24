@@ -16,6 +16,7 @@ Stéphane Aicardi
 
 14:30 Discussion IA et Astronomie.
 animée par André Schaaff
+vous pouvez décrire brièvement vos travaux autour de l'IA ici https://pad.unistra.fr/p/SEMI2025-IA
 
 15:00 Présentation / démo de l'outil Data Stewardship Wizard, un outil de gestion de PGD (plan de gestion de données). 
 Laura Debisschop et Baptiste Cecconi 
