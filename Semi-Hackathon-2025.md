@@ -65,7 +65,7 @@ Gilles Landais
 
 15:00 Pause café
 
-15:30 Discussion autour d'EOSC.
+15:30 Présentation puis Discussion autour d'EOSC.
 animée par Pierre Le Sidaner
 
 16:30 Présentation de dernière minute, discussion, puis  conclusion
