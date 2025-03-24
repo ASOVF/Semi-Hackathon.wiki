@@ -18,7 +18,7 @@ Le programme est disponible ici:
 
 
 
-Les réunions précédentes :
+Les réunions précédentes (en cours de màj):
 
 [Réunion 2024](https://github.com/ASOVF/Semi-Hackathon/wiki/Semi-Hackathon-2024)
 
