@@ -70,7 +70,7 @@ Gilles Landais
 15:30 Présentation puis Discussion autour d'EOSC.
 animée par Pierre Le Sidaner
 
-vous pouvez décrire brièvement vos travaux autour d'EOSC https://pad.unistra.fr/p/SEMI2025-EOSC
+vous pouvez décrire brièvement vos travaux autour d'EOSC ici https://pad.unistra.fr/p/SEMI2025-EOSC
 
 16:30 Présentation de dernière minute, discussion, puis  conclusion
 
