@@ -22,13 +22,13 @@ animée par André Schaaff
 
 vous pouvez décrire brièvement vos travaux autour de l'IA ici https://pad.unistra.fr/p/SEMI2025-IA
 
-15:00 Présentation / démo de l'outil Data Stewardship Wizard, un outil de gestion de PGD (plan de gestion de données). 
-Laura Debisschop et Baptiste Cecconi 
+15:00 librairie pyVAMDC (https://github.com/VAMDC/pyVAMDC), principales fonctionnalités.
+Carlo Maria Zwölf et Nicolas Moreau
 
 15:30 Pause café
 
-16:00 librairie pyVAMDC (https://github.com/VAMDC/pyVAMDC), principales fonctionnalités.
-Carlo Maria Zwölf et Nicolas Moreau
+16:00 Présentation / démo de l'outil Data Stewardship Wizard, un outil de gestion de PGD (plan de gestion de données). 
+Laura Debisschop et Baptiste Cecconi 
 
 16:30 Présentation/démo  de l'utilisation du CROCC pour les services de l'OVGSO.
 Jean-Michel Glorian, Mickaël Boiziot et Loïc Bertin
