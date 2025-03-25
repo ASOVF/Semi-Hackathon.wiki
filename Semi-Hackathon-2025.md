@@ -17,7 +17,7 @@ Les membres du comité
 14:10 Détection d'émissions radio en provenance de Jupiter dans les données du réseau décamétrique.
 Stéphane Aicardi
 
-14:30 Discussion IA et Astronomie.
+14:30 Discussion IA et Astronomie (cf. points de discussion dans le pad dédié ci-après).
 animée par André Schaaff
 
 vous pouvez décrire brièvement vos travaux autour de l'IA ici https://pad.unistra.fr/p/SEMI2025-IA
