@@ -78,8 +78,7 @@ animée par Pierre Le Sidaner
 
 vous pouvez décrire brièvement vos travaux autour d'EOSC ici https://pad.unistra.fr/p/SEMI2025-EOSC
 
-16:30 Présentation de dernière minute, discussion, puis  conclusion
-[Conclusion](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/Semi-Hack-a-Thon-OVF-2025-conclusion.pdf)
+16:30 Présentation de dernière minute, discussion, puis [Conclusion](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/Semi-Hack-a-Thon-OVF-2025-conclusion.pdf)
 
 17:00 Clôture  de l'édition 2025. Le comité
 
