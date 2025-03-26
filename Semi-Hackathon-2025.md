@@ -6,6 +6,7 @@ Les supports sont disponibles ici https://github.com/ASOVF/Semi-Hackathon/tree/s
 
 
 Prise de notes collective : [Minutes](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/MinutesSEMIHACKATHON2025.pdf)
+
 (https://pad.unistra.fr/p/SEMIHACKATHON2025)
 
 ## Le programme
