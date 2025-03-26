@@ -73,7 +73,7 @@ Gilles Landais
 
 15:00 Pause café
 
-15:30 Présentation puis Discussion autour d'EOSC.
+15:30 Présentation puis Discussion autour d'EOSC ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/presentation_EOSC.pdf)).
 animée par Pierre Le Sidaner
 
 vous pouvez décrire brièvement vos travaux autour d'EOSC ici https://pad.unistra.fr/p/SEMI2025-EOSC
