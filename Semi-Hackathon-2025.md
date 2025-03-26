@@ -2,7 +2,7 @@
 
 Du mardi 25 mars 2025 14h au mercredi 26 mars 2025 17h à l'Observatoire de Paris (Salle du Conseil)
 
-Les supports sont disponibles ici https://github.com/ASOVF/Semi-Hackathon/tree/supports-2025
+Les supports sont disponibles ici (ainsi qu'au niveau des interventions) https://github.com/ASOVF/Semi-Hackathon/tree/supports-2025
 
 
 Prise de notes collective : [Minutes](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/MinutesSEMIHACKATHON2025.pdf)
