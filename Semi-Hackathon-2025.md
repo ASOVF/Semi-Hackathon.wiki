@@ -11,7 +11,7 @@ Pour la prise de notes collectives : https://pad.unistra.fr/p/SEMIHACKATHON2025
 A noter: Mardi 25 mars matin, Le Semi Hackathon est précédé par la dernière partie des journées annuelles OV France dont le programme complet est disponible ici : https://asov.obspm.fr/journees-asov/
 ### Mardi 25 mars
 
-14:00 Introduction du Semi Hackhathon. Nouvelles (MaDICS, AstroInfo 2025, etc.) et programme du semi. 
+14:00 Introduction du Semi Hackhathon. Nouvelles (MaDICS, AstroInfo 2025, etc.) et programme du semi ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/Semi-Hack-a-Thon-OVF-2025-Intro.pdf)). 
 Les membres du comité
 
 14:10 Détection d'émissions radio en provenance de Jupiter dans les données du réseau décamétrique ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/ML_NDA.pdf)).
