@@ -14,8 +14,7 @@ A noter: Mardi 25 mars matin, Le Semi Hackathon est précédé par la dernière 
 14:00 Introduction du Semi Hackhathon. Nouvelles (MaDICS, AstroInfo 2025, etc.) et programme du semi. 
 Les membres du comité
 
-14:10 Détection d'émissions radio en provenance de Jupiter dans les données du réseau décamétrique.
-[pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/ML_NDA.pdf)
+14:10 Détection d'émissions radio en provenance de Jupiter dans les données du réseau décamétrique ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/ML_NDA.pdf)).
 Stéphane Aicardi
 
 14:30 Discussion IA et Astronomie (cf. points de discussion dans le pad dédié ci-après).
