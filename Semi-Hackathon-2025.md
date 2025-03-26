@@ -53,7 +53,7 @@ Mathieu servillat et Onur Ates
 10:30 Evolution au sein de l'IVOA (OpenAPI - utilisation du format parquet)
 Pierre Le Sidaner
 
-11:00 Simbad et Registry.
+11:00 Simbad et Registry ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/VO-Simbad.pdf)).
 Anaïs Oberto
 
 11:30 Présentation/démo des outils construits autour d'exoplanet.eu 
