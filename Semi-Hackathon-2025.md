@@ -29,7 +29,7 @@ Carlo Maria Zwölf et Nicolas Moreau
 
 15:30 Pause café
 
-16:00 Présentation / démo de l'outil Data Stewardship Wizard, un outil de gestion de PGD (plan de gestion de données). 
+16:00 Présentation / démo de l'outil Data Stewardship Wizard, un outil de gestion de PGD (plan de gestion de données) ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/asov2025-slidefw.pdf)). 
 Laura Debisschop et Baptiste Cecconi 
 
 16:30 Présentation/démo  de l'utilisation du CROCC pour les services de l'OVGSO.
