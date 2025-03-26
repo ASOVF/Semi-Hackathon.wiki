@@ -82,7 +82,6 @@ vous pouvez décrire brièvement vos travaux autour d'EOSC ici https://pad.unist
 
 17:00 Clôture  de l'édition 2025. Le comité
 
-En route pour le 12ème Semi-hackathon dans la foulée des Journées annuelles de l'Action Spécifique Observatoires Virtuels France !
-
-
 Bon retour à toutes et à tous
+
+En route pour le 12ème Semi-hackathon dans la foulée des Journées annuelles de l'Action Spécifique Observatoires Virtuels France !
