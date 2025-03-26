@@ -68,7 +68,7 @@ Nathan Barloy
 14:00 Évolutions des techniques de développement de VOLLT ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/vollt-evolution.pdf)).
 Grégory Mantelet
 
-14:30 extraction et exploitation de metadata DataOrigin dans VOTable.
+14:30 extraction et exploitation de metadata DataOrigin dans VOTable ([page html](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/DataOrigin.html)).
 Gilles Landais
 
 15:00 Pause café
