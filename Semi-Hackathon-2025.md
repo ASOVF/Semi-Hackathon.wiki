@@ -64,7 +64,7 @@ Nathan Barloy
 
 12:30 Pause repas
 
-14:00 Évolutions des techniques de développement de VOLLT ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/vollt-evolution.pdf)) .
+14:00 Évolutions des techniques de développement de VOLLT ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/vollt-evolution.pdf)).
 Grégory Mantelet
 
 14:30 extraction et exploitation de metadata DataOrigin dans VOTable.
