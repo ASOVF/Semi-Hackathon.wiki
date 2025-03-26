@@ -45,7 +45,7 @@ poursuite ailleurs pour celles et ceux qui le souhaitent !
 9:05 JMMC Data Science (TAP) ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/2025_03_26_JMMC_data_science.pdf)).
 Laurent Bourgès et Guillaume Mella
 
-9:35 Portail Web pour l'accès aux données hautes énergies Cherenkov.
+9:35 Portail Web pour l'accès aux données hautes énergies Cherenkov (https://gitlab.obspm.fr/oates/ctao-data-explorer).
 Mathieu servillat et Onur Ates
 
 10:05 Pause café
