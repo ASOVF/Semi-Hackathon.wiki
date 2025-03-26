@@ -57,7 +57,7 @@ Pierre Le Sidaner
 11:00 Simbad et Registry ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/VO-Simbad.pdf)).
 Anaïs Oberto
 
-11:30 Présentation/démo des outils construits autour d'exoplanet.eu 
+11:30 Présentation/démo des outils construits autour d'exoplanet.eu ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/presentation_tech_des_exotools_ASOV_2025_v2.pdf)).
 Pierre-Yves Martin
 
 12:00 Présentation d'un outil de génération de table obscore ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/presentation.pdf)).
