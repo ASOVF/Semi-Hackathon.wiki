@@ -50,8 +50,8 @@ Mathieu servillat et Onur Ates
 
 10:05 Pause café
 
-10:30 Evolution au sein de l'IVOA (OpenAPI - utilisation du format parquet)
-C'était finalement une discussion donc cf. pad collaboratif
+10:30 Evolution au sein de l'IVOA (OpenAPI - utilisation du format parquet).
+C'était finalement une discussion donc cf. pad collaboratif.
 Pierre Le Sidaner
 
 11:00 Simbad et Registry ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/VO-Simbad.pdf)).
