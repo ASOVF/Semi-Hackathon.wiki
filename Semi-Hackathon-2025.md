@@ -21,8 +21,8 @@ Stéphane Aicardi
 
 14:30 Discussion IA et Astronomie (cf. points de discussion dans le pad dédié ci-après).
 animée par André Schaaff
-
-vous pouvez décrire brièvement vos travaux autour de l'IA ici https://pad.unistra.fr/p/SEMI2025-IA
+[pad IA et astronomie](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/SEMI2025-IA.pdf)
+vous pouvez décrire brièvement vos travaux autour de l'IA ici pad.unistra.fr/p/SEMI2025-IA
 
 15:00 librairie pyVAMDC (https://github.com/VAMDC/pyVAMDC), principales fonctionnalités.
 https://colab.research.google.com/drive/1gHRtWupunxVAclogcqXGoZ801HrPLq-f?usp=sharing
