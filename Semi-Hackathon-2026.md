@@ -7,8 +7,7 @@ Les supports seront disponibles ici (ainsi qu'au niveau des interventions) https
 
 Prise de notes collective :
 
-[Notes collectives](pad.unistra.fr/p/SEMIHACKATHON2026
-)
+
 ## Le programme
 A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière partie des journées annuelles OV France dont le programme complet est disponible ici : https://asov.obspm.fr/journees-asov/
 ### Mardi 25 mars
