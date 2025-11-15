@@ -11,7 +11,7 @@ Attention pour les extérieurs : ne pas accéder via l'IAP
 
 Le programme est disponible ici:
 
-[Réunion 2026](https://github.com/ASOVF/Semi-Hackathon/wiki/Semi-Hackathon-2026)
+ [Réunion 2026](https://github.com/ASOVF/Semi-Hackathon/wiki/Semi-Hackathon-2026)
 
 [Réunion 2025](https://github.com/ASOVF/Semi-Hackathon/wiki/Semi-Hackathon-2025)
 
