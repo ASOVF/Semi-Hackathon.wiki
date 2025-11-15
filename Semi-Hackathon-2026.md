@@ -5,7 +5,7 @@ Du mardi 10 mars 2026 14h au mercredi 11 mars 2026 17h à l'Observatoire de Pari
 Les supports seront disponibles ici (ainsi qu'au niveau des interventions) https://github.com/ASOVF/Semi-Hackathon/tree/supports-2026
 
 
-Prise de notes collective : [Minutes](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/MinutesSEMIHACKATHON2025.pdf)
+Prise de notes collective :
 
 pad.unistra.fr/p/SEMIHACKATHON2026
 
