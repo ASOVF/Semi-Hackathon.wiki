@@ -3,7 +3,7 @@
 
 Les réunions annuelles sont semi-structurées et proposent des présentations, démos, tutoriels, discussions, etc.
 
-**La réunion 2025 aura lieu à Paris les 25 et 26 mars 2025 en salle du Conseil de l'observatoire de Paris**
+**La réunion 2025 aura lieu à Paris les 10 et 11 mars 2025 en salle des séminaires de l'IAP **
 
 A Noter: Une liste de participant(e)s a été déposé à l'accueil de l'Observatoire
 
