@@ -53,4 +53,4 @@ poursuite ailleurs pour celles et ceux qui le souhaitent !
 
 Bon retour à toutes et à tous
 
-En route pour le 13ème Semi-hackathon dans la foulée des Journées annuelles de l'Action Spécifique Observatoires Virtuels France !
+En route pour le 12ème Semi-hackathon dans la foulée des Journées annuelles de l'Action Spécifique Observatoires Virtuels France !
