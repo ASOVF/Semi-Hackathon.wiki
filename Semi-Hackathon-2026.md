@@ -15,19 +15,9 @@ A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière 
 14:00 Introduction du Semi Hackhathon. Nouvelles (MaDICS, AstroInfo 2025 et 27, etc.) et programme du semi ([pdf](). 
 Les membres du comité
 
-14:10 
-
-14:30 
-
-vous pouvez décrire brièvement vos travaux ...
-
-15:00 
 15:30 Pause café
 
-16:00 Présentation / démo de l'outil Data Stewardship Wizard, un outil de gestion de PGD (plan de gestion de données) ([pdf](https://github.com/ASOVF/Semi-Hackathon/blob/supports-2025/asov2025-slidefw.pdf)). 
-Laura Debisschop et Baptiste Cecconi 
 
-16:30 
 17:00 Fin de la journée
 
 poursuite ailleurs pour celles et ceux qui le souhaitent !
