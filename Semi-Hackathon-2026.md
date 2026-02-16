@@ -10,7 +10,7 @@ Prise de notes collective :
 
 ## Le programme
 A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière partie des journées annuelles OV France dont le programme complet est disponible ici : https://asov.obspm.fr/journees-asov/
-### Mardi 25 mars
+### Mardi 10 mars
 
 14:00 Introduction du Semi Hackhathon. Nouvelles (MaDICS, AstroInfo 2025 et 27, etc.) et programme du semi ([pdf](). 
 Les membres du comité
