@@ -52,7 +52,8 @@ poursuite ailleurs pour celles et ceux qui le souhaitent !
 
 12:30 Pause repas
 
-14:00 à venir
+14:00 discussion, prospective
+l'OV dans vos établissements, moyens humains et techniques, attentes vis à vis de la communauté OV ? 
 
 14:30 à venir
 
