@@ -30,17 +30,16 @@ Les membres du comité
 poursuite ailleurs pour celles et ceux qui le souhaitent !
 
 ## Mercredi 11 mars
-9:00 Introduction de la journée
+9:00 Introduction de la journée et on démarre !
 
-9:05 
+9:00 R&D autour du registry, gilles landais 
+9:30 EPN-TAP et sémantique / VODML ??, Stéphane Erard
+10:00 Mise en place d'une double authentification par TOTP, Loïc Bertin
 
-9:35 
-10:05 Pause café
+10:30 Pause café
 
-10:30
-11:00 
-
-11:30 
+10:50 Retour d'expérience : timescaledb; Mickaël Boiziot
+11:20 hands-on/tutorial d'Astro-COLIBRI, fabien Schüssler
 12:00 
 
 12:30 Pause repas
