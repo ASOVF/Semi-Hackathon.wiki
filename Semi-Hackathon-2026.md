@@ -17,9 +17,9 @@ A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière 
 14:10 IA, quoi de neuf depuis la discussion de 2025), Discussion, démos, exemples
 - Integrating pyVAMDC with LLMs - from MCP to SKILLS (demo), Carlo, Maria Zwölf
 - serveur MCP au CDS
-- à venir
+- autres à venir
 
-15:00 Tutoriel sur la création et visualisation de HiPS 3D dans Aladin Lite , Matthieu Baumann, Thomas Boch, 30 minutes
+15:00 Tutoriel sur la création et visualisation de HiPS 3D dans Aladin Lite , Matthieu Baumann, Thomas Boch
 
 15:30 Pause café
 
@@ -52,13 +52,13 @@ poursuite ailleurs pour celles et ceux qui le souhaitent !
 
 12:30 Pause repas
 
-14:00 
+14:00 à venir
 
-14:30 
+14:30 à venir
 
 15:00 Pause café
 
-15:30 
+15:30 à venir
 
 
 16:30 
