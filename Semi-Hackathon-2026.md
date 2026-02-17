@@ -17,7 +17,7 @@ A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière 
 14:10 IA, quoi de neuf depuis la discussion de 2025), Discussion, démos, exemples
 - Integrating pyVAMDC with LLMs - from MCP to SKILLS (demo), Carlo, Maria Zwölf
 - serveur MCP au CDS
-- autres à venir
+- Les outils institutionnels (Emmy, etc.), retours d'expérience , 
 
 15:00 Tutoriel sur la création et visualisation de HiPS 3D dans Aladin Lite , Matthieu Baumann, Thomas Boch
 
@@ -25,7 +25,7 @@ A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière 
 
 15:50 HE ObsCore & DataLink implementations, Matthieu Servillat
 
-16:20 tuto/présentation sur comment créer un plateforme éditoriale/collaborative autour d'une API/BDD, Pierre-Yves Martin
+16:20 
 
 16:50 résumé de la journée
 
@@ -44,25 +44,23 @@ poursuite ailleurs pour celles et ceux qui le souhaitent !
 
 10:30 Pause café
 
-10:50 Retour d'expérience : timescaledb; Mickaël Boiziot
-
 11:20 hands-on/tutorial d'Astro-COLIBRI, fabien Schüssler
 
-12:00 
+12:00 tuto/présentation sur comment créer un plateforme éditoriale/collaborative autour d'une API/BDD, Pierre-Yves Martin
 
 12:30 Pause repas
 
-14:00 discussion, prospective
-l'OV dans vos établissements, moyens humains et techniques, attentes vis à vis de la communauté OV ? 
+14:00 Retour d'expérience : timescaledb; Mickaël Boiziot
 
 14:30 à venir
 
-15:00 Pause café
+15:00 Pause café (?)
 
 15:30 à venir
 
-
-16:30 
+16:00 Etat des lieux, prospective
+l'OV dans vos établissements, moyens humains et techniques, attentes vis à vis de la communauté OV ? 
++ temps de discussion tous ensemble
 
 17:00 Clôture  de l'édition 2026. Le comité
 
