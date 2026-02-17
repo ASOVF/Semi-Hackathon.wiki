@@ -19,9 +19,9 @@ Les membres du comité
 - serveur MCP au CDS
 - à venir
 
-15:00 Tutoriel sur la création et visualisation de HiPS 3D dans Aladin Lite , Matthieu Baumann, Thomas Boch, 30 minutes
+**15:00 **Tutoriel sur la création et visualisation de HiPS 3D dans Aladin Lite , Matthieu Baumann, Thomas Boch, 30 minutes
 
-15:30 Pause café
+**15:30** Pause café
 15:50 HE ObsCore & DataLink implementations, Matthieu Servillat
 16:20 tuto/présentation sur comment créer un plateforme éditoriale/collaborative autour d'une API/BDD, Pierre-Yves Martin
 16:50 résumé de la journée
