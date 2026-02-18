@@ -22,13 +22,13 @@ A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière 
 - Les outils institutionnels (Emmy, etc.), retours d'expérience ?,
 - côté infrastructure, comme faites-vous ?, GPU, etc.  
 
-15:10 Tutoriel sur la création et visualisation de HiPS 3D dans Aladin Lite , Matthieu Baumann, Thomas Boch
+Session tutoriels
+15:10 Tutoriel, la création et visualisation de HiPS 3D dans Aladin Lite , Matthieu Baumann, Thomas Boch
 
 15:40  Pause café
 
-16:00 Implémentations HE ObsCore & DataLink implementations, Matthieu Servillat
+16:00 Tutoriel, Comment créer un plateforme éditoriale/collaborative autour d'une API/BDD, Pierre-Yves Martin
 
-16:20 
 
 16:50 résumé de la journée
 
@@ -49,7 +49,7 @@ poursuite ailleurs pour celles et ceux qui le souhaitent !
 
 11:20 hands-on/tutorial d'Astro-COLIBRI, Fabien Schüssler
 
-12:00 tutoriel/présentation, Comment créer un plateforme éditoriale/collaborative autour d'une API/BDD, Pierre-Yves Martin
+12:00 Implémentations HE ObsCore & DataLink implementations, Matthieu Servillat
 
 12:30 Pause repas
 
