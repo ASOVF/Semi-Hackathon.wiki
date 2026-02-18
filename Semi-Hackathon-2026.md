@@ -27,7 +27,7 @@ Session tutoriels
 
 15:40  Pause café
 
-16:00 Tutoriel, Comment créer un plateforme éditoriale/collaborative autour d'une API/BDD, Pierre-Yves Martin
+16:10 Tutoriel, Comment créer un plateforme éditoriale/collaborative autour d'une API/BDD, Pierre-Yves Martin
 
 
 16:50 résumé de la journée
