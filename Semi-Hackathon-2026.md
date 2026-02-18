@@ -41,7 +41,9 @@ poursuite ailleurs pour celles et ceux qui le souhaitent !
 ## Mercredi 11 mars
 9:00 Introduction de la journée et on démarre !
 
-9:00 R&D autour du registry, Gilles Landais 
+Session IVOA
+
+9:00 R&D autour du Registry, Gilles Landais 
 
 9:30 EPN-TAP et sémantique / VODML ??, Stéphane Erard
 
@@ -49,27 +51,33 @@ poursuite ailleurs pour celles et ceux qui le souhaitent !
 
 10:30 Pause café
 
-11:20 hands-on/tutorial d'Astro-COLIBRI, Fabien Schüssler
+11:00 hands-on/tutorial d'Astro-COLIBRI, Fabien Schüssler
 
-12:00 Implémentations HE ObsCore & DataLink implementations, Matthieu Servillat
+11:30 Implémentations HE ObsCore & DataLink implementations, Matthieu Servillat
+
+12:00 discussion ou intervention de dernière minute
 
 12:30 Pause repas
 
 session retours d'expérience
+
 14:00 Retour d'expérience : TimescaleDB, Mickaël Boiziot
 
 14:30 Java 8 à 25 (OpenJDK), GraalVM/GraalPy, Laurent Bourgès
 
-15:00 Pause café (?)
-
-15:30 à venir
-
-16:00 Etat des lieux, prospective
+15:00 Etat des lieux, prospective
 l'OV dans vos établissements, moyens humains et techniques, attentes vis à vis de la communauté OV ? 
 + temps de discussion tous ensemble
 
-17:00 Clôture  de l'édition 2026. Le comité
+15:30 Pause café (?)
 
-Bon retour à toutes et à tous
+16:00 discussion tous le monde ou en petits groupe
+
+16:30 Clôture  de l'édition 2026. Le comité
+
+Celles et ceux qui le souhaitent peuvent prolonger les interactions
+
+
+17:00 Bon retour à toutes et à tous, on libère la salle
 
 En route pour le 13ème Semi-hackathon dans la foulée des Journées annuelles de l'Action Spécifique Observatoires Virtuels France !
