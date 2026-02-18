@@ -13,18 +13,18 @@ Le programme
 A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière partie des journées annuelles OV France dont le programme complet est disponible ici : https://asov.obspm.fr/journees-asov/
 ### Mardi 10 mars
 
-14:00 Introduction du Semi Hackhathon. Nouvelles (action DatAstro du GDR MaDICS, AstroInfo 2025 et 27, etc.) et programme du semi ([pdf](), Les membres du comité
+14:00 Introduction du Semi Hackhathon. Nouvelles (action DatAstro du GDR MaDICS, AstroInfo 2025 et 27, etc.) et programme du semi, Les membres du comité
 
 14:10 IA, quoi de neuf depuis la discussion de 2025), Discussion, démos, exemples
 - Integrating pyVAMDC with LLMs - from MCP to SKILLS (demo), Carlo, Maria Zwölf
 - serveur MCP au CDS
 - Les outils institutionnels (Emmy, etc.), retours d'expérience , 
 
-15:00 Tutoriel sur la création et visualisation de HiPS 3D dans Aladin Lite , Matthieu Baumann, Thomas Boch
+15:10 Tutoriel sur la création et visualisation de HiPS 3D dans Aladin Lite , Matthieu Baumann, Thomas Boch
 
-15:30 Pause café
+15:40  Pause café
 
-15:50 HE ObsCore & DataLink implementations, Matthieu Servillat
+16:00 HE ObsCore & DataLink implementations, Matthieu Servillat
 
 16:20 
 
