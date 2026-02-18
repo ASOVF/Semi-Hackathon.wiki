@@ -26,7 +26,7 @@ A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière 
 
 15:40  Pause café
 
-16:00 HE ObsCore & DataLink implementations, Matthieu Servillat
+16:00 Implémentations HE ObsCore & DataLink implementations, Matthieu Servillat
 
 16:20 
 
@@ -53,9 +53,10 @@ poursuite ailleurs pour celles et ceux qui le souhaitent !
 
 12:30 Pause repas
 
-14:00 Retour d'expérience : timescaledb; Mickaël Boiziot
+session retours d'expérience
+14:00 Retour d'expérience : TimescaleDB, Mickaël Boiziot
 
-14:30 java 8 - 25 (openjdk), graalvm/py, Laurent Bourgès
+14:30 Java 8 à 25 (OpenJDK), GraalVM/GraalPy, Laurent Bourgès
 
 15:00 Pause café (?)
 
