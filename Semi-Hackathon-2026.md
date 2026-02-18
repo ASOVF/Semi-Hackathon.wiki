@@ -69,7 +69,7 @@ session retours d'expérience
 l'OV dans vos établissements, moyens humains et techniques, attentes vis à vis de la communauté OV ? 
 + temps de discussion tous ensemble
 
-15:30 Pause café (?)
+15:30 Pause café
 
 16:00 discussion tous le monde ou en petits groupe
 
