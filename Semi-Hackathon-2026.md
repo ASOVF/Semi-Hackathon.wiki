@@ -15,10 +15,12 @@ A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière 
 
 14:00 Introduction du Semi Hackhathon. Nouvelles (action DatAstro du GDR MaDICS, AstroInfo 2025 et 27, etc.) et programme du semi, Les membres du comité
 
-14:10 IA, quoi de neuf depuis la discussion de 2025), Discussion, démos, exemples
+14:10 Session spéciale IA, quoi de neuf depuis la discussion de 2025), Discussion, démos, exemples
 - Integrating pyVAMDC with LLMs - from MCP to SKILLS (demo), Carlo, Maria Zwölf
 - serveur MCP au CDS
-- Les outils institutionnels (Emmy, etc.), retours d'expérience , 
+- autre présentation ou démo ?
+- Les outils institutionnels (Emmy, etc.), retours d'expérience ?,
+- côté infrastructure, comme faites-vous ?, GPU, etc.  
 
 15:10 Tutoriel sur la création et visualisation de HiPS 3D dans Aladin Lite , Matthieu Baumann, Thomas Boch
 
@@ -37,7 +39,7 @@ poursuite ailleurs pour celles et ceux qui le souhaitent !
 ## Mercredi 11 mars
 9:00 Introduction de la journée et on démarre !
 
-9:00 R&D autour du registry, gilles landais 
+9:00 R&D autour du registry, Gilles Landais 
 
 9:30 EPN-TAP et sémantique / VODML ??, Stéphane Erard
 
@@ -45,9 +47,9 @@ poursuite ailleurs pour celles et ceux qui le souhaitent !
 
 10:30 Pause café
 
-11:20 hands-on/tutorial d'Astro-COLIBRI, fabien Schüssler
+11:20 hands-on/tutorial d'Astro-COLIBRI, Fabien Schüssler
 
-12:00 tuto/présentation sur comment créer un plateforme éditoriale/collaborative autour d'une API/BDD, Pierre-Yves Martin
+12:00 tutoriel/présentation, Comment créer un plateforme éditoriale/collaborative autour d'une API/BDD, Pierre-Yves Martin
 
 12:30 Pause repas
 
