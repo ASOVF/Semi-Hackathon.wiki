@@ -2,13 +2,14 @@
 
 Du mardi 10 mars 2026 14h au mercredi 11 mars 2026 17h à l'IAP (Salle des séminaires)
 
+# (attention : en cours d'élaboration, position des interventions et durées des interventions nonf figées)
 Les supports seront disponibles ici (ainsi qu'au niveau des interventions) https://github.com/ASOVF/Semi-Hackathon/tree/supports-2026
 
 
 Prise de notes collective :
 
 
-Le programme (attention : en cours d'élaboration, position des interventions et durées des interventions nonf figées)
+Le programme 
 A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière partie des journées annuelles OV France dont le programme complet est disponible ici : https://asov.obspm.fr/journees-asov/
 ### Mardi 10 mars
 
