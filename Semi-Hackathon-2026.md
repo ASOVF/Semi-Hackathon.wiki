@@ -12,7 +12,7 @@ Le programme (attention : en cours d'élaboration, position des interventions et
 A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière partie des journées annuelles OV France dont le programme complet est disponible ici : https://asov.obspm.fr/journees-asov/
 ### Mardi 10 mars
 
-14:00 Introduction du Semi Hackhathon. Nouvelles (MaDICS, AstroInfo 2025 et 27, etc.) et programme du semi ([pdf](), Les membres du comité
+14:00 Introduction du Semi Hackhathon. Nouvelles (action DatAstro du GDR MaDICS, AstroInfo 2025 et 27, etc.) et programme du semi ([pdf](), Les membres du comité
 
 14:10 IA, quoi de neuf depuis la discussion de 2025), Discussion, démos, exemples
 - Integrating pyVAMDC with LLMs - from MCP to SKILLS (demo), Carlo, Maria Zwölf
