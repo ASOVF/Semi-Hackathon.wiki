@@ -16,6 +16,7 @@ A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière 
 14:00 Introduction du Semi Hackhathon. Nouvelles (Action DatAstro du GDR MaDICS, AstroInfo 2025 et 27, etc.) et programme du semi, Les membres du comité
 
 14:10 Session spéciale IA, quoi de neuf depuis la discussion de 2025), Discussion, démos, exemples
+[Prise de notes collective session IA](https://pad.unistra.fr/p/I2026)
 - Integrating pyVAMDC with LLMs - from MCP to SKILLS (demo), Carlo, Maria Zwölf
 - serveur MCP au CDS
 - autre présentation ou démo ?
