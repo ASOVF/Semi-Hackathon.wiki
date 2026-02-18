@@ -53,7 +53,7 @@ poursuite ailleurs pour celles et ceux qui le souhaitent !
 
 14:00 Retour d'expérience : timescaledb; Mickaël Boiziot
 
-14:30 à venir
+14:30 java 8 - 25 (openjdk), graalvm/py, Laurent Bourgès
 
 15:00 Pause café (?)
 
