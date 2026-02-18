@@ -24,6 +24,7 @@ A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière 
 
 Session tutoriels
 
+
 15:10 Tutoriel, la création et visualisation de HiPS 3D dans Aladin Lite , Matthieu Baumann, Thomas Boch
 
 15:45  Pause café
