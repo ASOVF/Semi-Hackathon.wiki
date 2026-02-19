@@ -2,7 +2,7 @@
 
 Du mardi 10 mars 2026 14h au mercredi 11 mars 2026 17h à l'IAP (Salle des séminaires)
 
-# (attention : en cours d'élaboration, position et durées des interventions non figées)
+# (en cours d'élaboration)
 Les supports seront disponibles ici (ainsi qu'au niveau des interventions) https://github.com/ASOVF/Semi-Hackathon/tree/supports-2026
 
 
