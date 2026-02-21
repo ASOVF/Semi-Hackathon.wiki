@@ -5,7 +5,7 @@ Du mardi 10 mars 2026 14h au mercredi 11 mars 2026 17h à l'IAP (Salle des sémi
 Les supports seront disponibles ici (ainsi qu'au niveau des interventions) https://github.com/ASOVF/Semi-Hackathon/tree/supports-2026
 
 
-[Prise de notes collective](https://pad.unistra.fr/p/SEMIHACKATHON2026)
+[pour la prise de notes collective](https://pad.unistra.fr/p/SEMIHACKATHON2026)
 
 
 Le programme 
