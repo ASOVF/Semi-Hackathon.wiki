@@ -27,12 +27,11 @@ Session tutoriels
 
 15:10 Tutoriel, la création et visualisation de HiPS 3D dans Aladin Lite , Matthieu Baumann, Thomas Boch
 
-15:45  Pause café
+15:50  Pause café
 
-16:15 Tutoriel, Comment créer un plateforme éditoriale/collaborative autour d'une API/BDD, Pierre-Yves Martin
+16:15 Tutoriel, Comment créer une plateforme éditoriale/collaborative autour d'une API/BDD, Pierre-Yves Martin
 
-
-16:50 résumé de la journée
+16:50 résumé de la journée, etc. 
 
 17:00 Fin de la journée
 
@@ -53,13 +52,13 @@ Session IVOA
 
 11:00 hands-on/tutorial d'Astro-COLIBRI, Fabien Schüssler
 
-11:30 Implémentations HE ObsCore & DataLink implementations, Matthieu Servillat
+11:30 Implémentations HE ObsCore & DataLink, Matthieu Servillat
 
 12:00 discussion ou intervention de dernière minute
 
 12:30 Pause repas
 
-session retours d'expérience
+Session retours d'expérience
 
 14:00 Retour d'expérience : TimescaleDB, Mickaël Boiziot
 
