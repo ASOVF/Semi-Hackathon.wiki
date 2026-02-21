@@ -1,8 +1,7 @@
-**2015...2026 Le Semi Hackathon OV France a 11 ans** !
+2015...2026 Le Semi Hackathon OV France a bien entamé sa deuxième décennie
 
 Du mardi 10 mars 2026 14h au mercredi 11 mars 2026 17h à l'IAP (Salle des séminaires)
 
-# (en cours d'élaboration)
 Les supports seront disponibles ici (ainsi qu'au niveau des interventions) https://github.com/ASOVF/Semi-Hackathon/tree/supports-2026
 
 
