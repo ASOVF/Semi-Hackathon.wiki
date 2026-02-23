@@ -46,11 +46,11 @@ Session IVOA
 
 9:30 EPN-TAP et sémantique / VODML ??, Stéphane Erard
 
-10:00 Mise en place d'une double authentification par TOTP, Loïc Bertin
+9:50 Mise en place d'une double authentification par TOTP, Loïc Bertin
 
-10:30 Pause café
+10:20 Pause café
 
-11:00 hands-on/tutorial d'Astro-COLIBRI, Fabien Schüssler
+10:50 hands-on/tutorial d'Astro-COLIBRI, Fabien Schüssler
 
 11:30 Implémentations HE ObsCore & DataLink, Matthieu Servillat
 
