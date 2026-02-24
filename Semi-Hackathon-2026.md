@@ -17,7 +17,7 @@ A noter: Mardi 10 mars matin, Le Semi Hackathon est précédé par la dernière 
 14:10 Session spéciale IA, quoi de neuf depuis la discussion de 2025), Discussion, démos, exemples
 [Prise de notes collective session IA](https://pad.unistra.fr/p/I2026)
 - Integrating pyVAMDC with LLMs - from MCP to SKILLS (demo), Carlo, Maria Zwölf
-- serveur MCP au CDS
+- serveur MCP au CDS, Thomas Boch
 - autre présentation ou démo ?
 - Les outils institutionnels (Emmy, etc.), retours d'expérience ?,
 - côté infrastructure, comme faites-vous ?, GPU, etc.  
