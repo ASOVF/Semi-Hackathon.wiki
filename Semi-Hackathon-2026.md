@@ -44,7 +44,7 @@ Session IVOA
 
 9:00 R&D autour du Registry, Gilles Landais 
 
-9:30 EPN-TAP et sémantique / VODML ??, Stéphane Erard
+9:30 Trouver les planètes dans les archives télescopiques avec ST-MOC, Stéphane Erard
 
 9:50 Mise en place d'une double authentification par TOTP, Loïc Bertin
 
