@@ -54,7 +54,7 @@ Session IVOA
 
 11:30 Implémentations HE ObsCore & DataLink, Matthieu Servillat
 
-12:00 discussion ou intervention de dernière minute
+12:00 Jean-Michel Glorian anime une discussion surprise
 
 12:30 Pause repas
 
